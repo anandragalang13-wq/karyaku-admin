@@ -1,0 +1,19 @@
+# Tambahkan / ubah baris-baris ini di file .env proyek Laravel Anda
+
+APP_NAME="KARYAKU Admin"
+APP_LOCALE=id
+APP_TIMEZONE=Asia/Jakarta
+
+# Tidak butuh database Laravel (data semua di Supabase) -> pakai file
+SESSION_DRIVER=file
+CACHE_STORE=file
+QUEUE_CONNECTION=sync
+
+# Supabase: Dashboard > Project Settings > API
+SUPABASE_URL=https://qkkvrmscrmkrpitnhhzb.supabase.co
+# Pakai kunci "service_role" (RAHASIA!), BUKAN kunci anon/publishable.
+SUPABASE_SERVICE_ROLE_KEY=
+
+# Akun login panel admin
+ADMIN_EMAIL=admin@karyaku.id
+ADMIN_PASSWORD=ganti-dengan-sandi-kuat
